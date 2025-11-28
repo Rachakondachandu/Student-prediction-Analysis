@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f1f1f1;
+}
+
+.login-wrapper {
+  display: flex;
+  height: 100vh;
+}
+
+.login-left, .login-right {
+  flex: 1;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-left {
+  background-color: #6ccdd6;
+  color: rgb(65, 73, 232);
+}
+
+.login-left h2 {
+  margin-bottom: 10px;
+}
+
+.login-left input {
+  padding: 10px;
+  margin: 10px 0;
+  width: 80%;
+  border: none;
+  border-radius: 5px;
+}
+
+.login-left button {
+  padding: 10px 20px;
+  background-color: #9d7bca;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+.login-left .signup-btn {
+  background: none;
+  color: #7f0f0f;
+  border: 1px solid #5a1515;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+.signup-bt{
+  background: red;
+}
+
+.login-left a {
+  color: #aaa;
+  font-size: 14px;
+}
+
+.login-right {
+  background-color: #ac8ad9;
+  color: rgb(97, 29, 29);
+  text-align: center;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+}
+
+.login-right h1 {
+  font-size: 36px;
+}
+
+.login-right span {
+  font-weight: bold;
+  font-size: 40px;
+}
+
+.login-right img {
+  width: 80%;
+  margin-top: 30px;
+  max-width: 350px;
+}
